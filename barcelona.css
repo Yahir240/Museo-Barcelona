@@ -1,0 +1,237 @@
+
+body{
+    margin: 0px;
+    background-color: #f2f2f2;
+    font-family: Arial;
+}
+
+/* Encabezado */
+
+#encabezado{
+    background-color: #111b36;
+    color: white;
+    padding: 20px;
+    border-bottom: 5px solid #a50044;
+}
+
+#encabezado h1{
+    margin: 0px;
+}
+
+/* Menú */
+
+#menu{
+    background-color: #004d98;
+    padding: 18px;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#menu a{
+    color: white;
+}
+
+/* Página principal */
+
+#inicio{
+    background-color: #a50044;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    border-bottom: 8px solid #edbb00;
+}
+
+/* Diseño general de las secciones */
+
+#palmares, #historia, #video, #galerias,
+#horario, #ubicacion, #entradas, #contacto{
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    color: #111b36;
+}
+
+/* Contenedor padre de las exposiciones */
+
+.exposiciones{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Contenedores de los trofeos */
+
+.trofeo{
+    width: 250px;
+    padding: 15px;
+    background-color: #111b36;
+    color: white;
+    border-bottom: 5px solid #edbb00;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.trofeo ul{
+    list-style-position: inside;
+    padding-left: 0px;
+}
+
+.trofeo h1{
+    color: #edbb00;
+    font-size: 40px;
+    margin: 8px;
+}
+
+.trofeo a{
+    color: #edbb00;
+}
+
+/* Galerías */
+
+.galeria{
+    background-color: #111b36;
+    color: white;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 5px solid #edbb00;
+    text-align: center;
+}
+
+.fotos{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+
+.fotos figure{
+    background-color: #004d98;
+    width: 300px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.fotos img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.fotos figcaption{
+    padding: 10px;
+    color: white;
+}
+
+.galeria a{
+    color: #edbb00;
+}
+
+/* Momentos históricos */
+
+.momento{
+    background-color: #004d98;
+    color: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-left: 8px solid #a50044;
+}
+
+/* Horarios y entradas */
+
+.informacion{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cuadro{
+    background-color: #111b36;
+    color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 5px solid #edbb00;
+    text-align: center;
+}
+
+.cuadro h1{
+    color: #edbb00;
+    font-size: 40px;
+}
+
+/* Ubicación */
+
+#ubicacion{
+    text-align: center;
+    border-bottom: 5px solid #004d98;
+}
+
+#ubicacion a{
+    color: #004d98;
+}
+
+/* Contacto y formulario */
+
+#contacto fieldset{
+    background-color: #111b36;
+    color: white;
+    border: 3px solid #edbb00;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#contacto legend{
+    background-color: #a50044;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#contacto input{
+    width: 250px;
+    padding: 8px;
+}
+
+#contacto select{
+    width: 250px;
+    padding: 8px;
+}
+
+#contacto button{
+    background-color: #a50044;
+    color: white;
+    padding: 10px;
+    border: 2px solid #edbb00;
+    border-radius: 5px;
+}
+
+/* Video */
+
+#video{
+    text-align: center;
+}
+
+/* Pie de página */
+
+#pie{
+    background-color: #111b36;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+#pie a{
+    color: #edbb00;
+}
